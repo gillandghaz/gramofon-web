@@ -22,7 +22,9 @@
     "jwks-rsa": {
       "jose": "^5.10.0"
     },
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.4",
+    "minimatch": "^11.0.12",
+    "websocket-driver": "^0.8.3"
   },
   "engines": {
     "node": "22.x"
